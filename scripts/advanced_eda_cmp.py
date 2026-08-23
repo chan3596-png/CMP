@@ -354,7 +354,7 @@ th {{ background-color: #f3f4f6; }}
 </html>
 """
     
-    report_path = '4. CMP/index.html'
+    report_path = 'index.html'
     os.makedirs(os.path.dirname(report_path), exist_ok=True)
     with open(report_path, 'w', encoding='utf-8') as f:
         f.write(html)
